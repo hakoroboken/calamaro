@@ -5,4 +5,7 @@
 |ubuntu|24.05LTS|
 |ROS2|Jazzy|
 
-GGGG
+# ビルド
+```
+./build.sh
+```
